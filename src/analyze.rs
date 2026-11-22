@@ -146,55 +146,23 @@ pub fn set_range(
 /// Remove higher values (x) from XY
 /// Returns XY-list
 pub fn remove_higher_x(values: Vec<Xy>, highest: f64) -> Vec<Xy> {
-    values
-        .into_iter()
-        .filter(|v| {
-            if v.0 <= highest {
-                return true;
-            }
-            false
-        })
-        .collect()
+    values.into_iter().filter(|v| v.0 <= highest).collect()
 }
 
 /// Remove lower values (x) from XY
 /// Returns XY-list
 pub fn remove_lower_x(values: Vec<Xy>, lowest: f64) -> Vec<Xy> {
-    values
-        .into_iter()
-        .filter(|v| {
-            if v.0 >= lowest {
-                return true;
-            }
-            false
-        })
-        .collect()
+    values.into_iter().filter(|v| v.0 >= lowest).collect()
 }
 
 /// Remove higher values (y) from XY
 /// Returns XY-list
 pub fn remove_higher_y(values: Vec<Xy>, highest: f64) -> Vec<Xy> {
-    values
-        .into_iter()
-        .filter(|v| {
-            if v.1 <= highest {
-                return true;
-            }
-            false
-        })
-        .collect()
+    values.into_iter().filter(|v| v.1 <= highest).collect()
 }
 
 /// Remove lower values (y) from XY
 /// Returns XY-list
 pub fn remove_lower_y(values: Vec<Xy>, lowest: f64) -> Vec<Xy> {
-    values
-        .into_iter()
-        .filter(|v| {
-            if v.1 >= lowest {
-                return true;
-            }
-            false
-        })
-        .collect()
+    values.into_iter().filter(|v| v.1 >= lowest).collect()
 }
